@@ -2,7 +2,7 @@
 
 ## Video Editor & Motion Designer
 
-I create scroll-stopping short-form videos, ads, and motion graphics for brands, creators, and businesses worldwide — based in Bangladesh, working remotely with international clients.
+I create scroll-stopping short-form videos, ads, and motion graphics for brands, creators, and businesses worldwide — based in Bangladesh, working remotely with clients across different time zones.
 
 **ROBOVERSE AI** — creating AI-powered video content and creative media.
 
